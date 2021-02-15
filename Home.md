@@ -24,7 +24,7 @@ decide on pairs/teams <br>
 decide what to work on <br>
 give points to trello tickets
 
-Retro Agenda
-Discuss what went well
-How could we improve as a group
+Retro Agenda <br>
+Discuss what went well <br>
+How could we improve as a group <br>
 Each pair explain what they have done. Questions encouraged.
