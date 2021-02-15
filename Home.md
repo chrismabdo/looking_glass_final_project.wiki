@@ -8,20 +8,20 @@ Lunch: 12:30 - 14:00 <br>
 Afternoon Session: 14:00 - 16:30 <br>
 Retro: flexible depending on people's schedules, decided on day
 
-Pairings
+Pairings <br>
 Pairs will be either groups of 2 & 3 (depending on task).
 
-Leader with devolved powers:
-Ollie
-Sarah
-Chris
-Ian
-Sujee
-Irina
+Leader with devolved powers: <br>
+Ollie <br>
+Sarah <br>
+Chris <br>
+Ian <br>
+Sujee <br>
+Irina <br>
 
-Stand Up Agenda
-decide on pairs/teams
-decide what to work on
+Stand Up Agenda <br>
+decide on pairs/teams <br>
+decide what to work on <br>
 give points to trello tickets
 
 Retro Agenda
